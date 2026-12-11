@@ -4,7 +4,7 @@ from rich.table import Table
 
 
 def main():
-    dist = 9
+    dist = int(input("Distancia em km: "))
 
     viagem = [Moto(dist), Caminhao(dist), Drone(dist)]
 
